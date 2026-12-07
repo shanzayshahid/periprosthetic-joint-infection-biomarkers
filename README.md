@@ -68,16 +68,16 @@ This finding is preliminary and requires validation in independent patient cohor
 ## Visualizations
 
 ### Principal Component Analysis
-![PCA Plot](figures/pca_plot.png)
+![PCA Plot](figures/02_pca_plot.png)
 
 ### Differential Gene Expression
-![Volcano Plot](figures/volcano_plot.png)
+![Volcano Plot](figures/03_volcano_plot.png)
 
 ### Top 30 Differentially Expressed Genes
-![Gene Expression Heatmap](figures/top30_heatmap.png)
+![Gene Expression Heatmap](figures/04_top30_heatmap.png)
 
 ### S1PR2 Candidate Biomarker Evaluation
-![S1PR2 ROC Curve](figures/s1pr2_roc_curve.png)
+![S1PR2 ROC Curve](figures/05_S1PR2_roc_curve.png)
 
 ## Limitations
 
