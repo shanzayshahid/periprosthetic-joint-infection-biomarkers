@@ -65,6 +65,20 @@ This finding is preliminary and requires validation in independent patient cohor
 - `figures/`: Data visualizations and analytical results
 - `results/`: Summary outputs from the analysis
 
+## Visualizations
+
+### Principal Component Analysis
+![PCA Plot](figures/pca_plot.png)
+
+### Differential Gene Expression
+![Volcano Plot](figures/volcano_plot.png)
+
+### Top 30 Differentially Expressed Genes
+![Gene Expression Heatmap](figures/top30_heatmap.png)
+
+### S1PR2 Candidate Biomarker Evaluation
+![S1PR2 ROC Curve](figures/s1pr2_roc_curve.png)
+
 ## Limitations
 
 This study is a computational reanalysis of publicly available patient data. Findings are exploratory and do not establish clinical diagnostic performance. Independent cohort validation and further experimental investigation are necessary to assess the potential clinical relevance of identified candidate biomarkers.
